@@ -1,0 +1,31 @@
+name: green_shop
+description: "Green Shop - Aplikasi Mobile Katalog Produk Organik & Eco-Friendly"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6             # State management & routing
+  sqflite: ^2.3.0          # Database lokal SQLite
+  path: ^1.8.3             # Utility path database & file
+  path_provider: ^2.1.6    # Lokasi folder dokumen aplikasi (DB & gambar produk)
+  intl: ^0.19.0            # Format mata uang Rupiah
+  image_picker: ^1.1.2     # Pilih gambar produk dari galeri
+  crypto: ^3.0.5           # Hash password (SHA-256)
+  shared_preferences: ^2.3.2 # Sesi "Ingat saya"
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.2.1     # Font handwritten (Caveat) & body (Nunito) - tema Earthy/Organic
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
